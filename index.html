@@ -6,7 +6,7 @@
 	<meta name="referrer" content="strict-origin-when-cross-origin">
 	<title>Charles Mbakop</title>
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="description" content="Charles Mbakop: marketing data analyst, founder of Boost Organic and computer science student at UMGC.">
+	<meta name="description" content="Charles Mbakop: software engineer at JPMorgan Chase, computer science master’s student at Georgia Tech and founder of Boost Organic.">
 	<meta name="theme-color" content="#ffd021">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,18 +20,21 @@
 		<nav aria-label="Main">
 			<a href="#about">About</a>
 			<a href="#projects">Projects</a>
+			<a href="#resume">Resume</a>
 			<a href="#contact">Contact</a>
-			<a href="https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:b4417050-804d-498f-9ae5-e3ab7876a647">Resume</a>
 		</nav>
 		<canvas id="stage" role="img" aria-label="Portrait of Charles Mbakop drawn with thousands of dots"></canvas>
 		<div class="copy">
 			<h1>Charles Mbakop</h1>
-			<p class="lede">Marketing data analyst, start-up founder and computer science student. Those dots are data points. Push them around.</p>
+			<p class="lede">Software engineer at JPMorgan Chase, building AI agents that take on the slow work. Those dots are data points. Push them around.</p>
 			<div class="picks" role="group" aria-label="Rearrange the dots">
 				<button type="button" data-shape="0" aria-pressed="true">Me</button>
-				<button type="button" data-shape="1" aria-pressed="false">$1.8M</button>
-				<button type="button" data-shape="2" aria-pressed="false">$3,000</button>
-				<button type="button" data-shape="3" aria-pressed="false">5 stars</button>
+				<button type="button" data-shape="1" aria-pressed="false">4 days</button>
+				<button type="button" data-shape="2" aria-pressed="false">40%</button>
+				<button type="button" data-shape="3" aria-pressed="false">1,000+</button>
+				<button type="button" data-shape="4" aria-pressed="false">$1.8M</button>
+				<button type="button" data-shape="5" aria-pressed="false">$3,000</button>
+				<button type="button" data-shape="6" aria-pressed="false">5 stars</button>
 			</div>
 			<p id="caption">Hi, I’m Charles. Pick a number to see where it comes from.</p>
 		</div>
@@ -40,19 +43,101 @@
 	<main>
 		<section class="analyst" id="about">
 			<div class="text">
-				<h2>I find the money hiding in the data</h2>
-				<p>As a marketing data analyst at <b>Flywheel Digital</b> and <b>Marriott International</b>, I used SQL, Excel and Python to manage enterprise accounts, run market research and find insights that increased client revenue and advertising ROI.</p>
-				<p>At Flywheel Digital I contributed to a case study that boosted Prime Day revenue year over year, and managed high-budget accounts.</p>
-				<a class="btn" href="https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:b4417050-804d-498f-9ae5-e3ab7876a647">Read my resume</a>
+				<h2>I build agents that clear the backlog</h2>
+				<p>At <b>JPMorgan Chase</b> I built an autonomous agent that finds vulnerable apps, patches them and deploys the fixes. It saves more than three engineer-days every cycle.</p>
+				<p>I’m also earning a master’s in computer science at <b>Georgia Tech</b>, graduating in January 2029.</p>
+				<a class="btn" href="#resume">See my resume</a>
 			</div>
 			<img src="images/charles.jpg" width="1000" height="1414" alt="Charles Mbakop smiling, wearing glasses and a dark zip-up" loading="lazy">
+		</section>
+
+		<section class="shipped" id="projects">
+			<h2>Two products I built from scratch</h2>
+			<div class="pair">
+				<article>
+					<h3>Esca</h3>
+					<p>Payments and contracts that protect people from online scams. The money is held until the buyer confirms they got what they paid for.</p>
+					<ol>
+						<li>Both sides verify their ID</li>
+						<li>They sign a contract</li>
+						<li>The payment is held</li>
+						<li>The buyer confirms and the seller is paid</li>
+					</ol>
+					<p>If they disagree, an AI referee weighs the contract and both sides’ photos, and hands hard cases to a person.</p>
+					<p class="stack">React, TypeScript, Supabase, Stripe Connect, Stripe Identity, Claude API</p>
+				</article>
+				<article>
+					<h3>AfterDark</h3>
+					<p>An iPhone app that suggests replies for dating apps while keeping chats private.</p>
+					<ol>
+						<li>You take a screenshot of the chat</li>
+						<li>Your phone reads it on the device</li>
+						<li>Only the text goes to an AI model, behind safety filters</li>
+						<li>You get suggested replies</li>
+					</ol>
+					<p class="stack">Capacitor, Supabase</p>
+				</article>
+			</div>
+		</section>
+
+		<section class="resume" id="resume">
+			<h2>Resume</h2>
+			<div class="job">
+				<h3>Software Engineer<span>JPMorgan Chase, Wilmington, DE</span></h3>
+				<ul>
+					<li>Built an autonomous agent on AWS that scans apps, sends subagents to patch vulnerabilities, raises change requests and deploys the fixes, saving 3+ engineer-days per cycle.</li>
+					<li>Cleared a set of security fixes in 4 days that is typically scoped at about 3 months, by patching a shared Spring Boot framework outside my team and driving the upgrade across the firm.</li>
+					<li>Saved a week per delivery with an agent that automates production creation of 1,200+ tables using AWS Glue, Athena and Jenkins, and fixes its own build failures.</li>
+					<li>Raised test coverage to 70%+ and cut build errors with unit, functional and component tests.</li>
+				</ul>
+			</div>
+			<div class="job">
+				<h3>Software Engineer Intern<span>JPMorgan Chase, Wilmington, DE</span></h3>
+				<ul>
+					<li>Cut data warehouse report delivery by 2 business days by refactoring 300+ ETL batch jobs and restructuring Airflow after a move to Snowflake and AWS Aurora.</li>
+					<li>Removed 3–5 days of manual reconciliation per cycle with a PySpark data quality check in Databricks.</li>
+					<li>Delivered a full-stack web app for a nonprofit in 24 hours at the Code for Good hackathon, using React, Node.js, Express and MongoDB.</li>
+				</ul>
+			</div>
+			<div class="job">
+				<h3>Software Engineer Fellow<span>Headstarter AI, remote</span></h3>
+				<ul>
+					<li>Cut customer support resolution time by 40% with an end-to-end AI agent built on the OpenAI API, AWS Lambda and API Gateway.</li>
+					<li>Grew my personal portfolio to 1,000+ users on AWS S3, with CloudWatch logging.</li>
+				</ul>
+			</div>
+			<div class="job">
+				<h3>Education<span>Georgia Institute of Technology</span></h3>
+				<ul>
+					<li>Master of Science in Computer Science, College of Computing. Graduating January 2029.</li>
+				</ul>
+			</div>
+			<div class="job">
+				<h3>Technical skills</h3>
+				<dl>
+					<dt>AI</dt><dd>Claude API, Claude Code, OpenAI API, Codex, Venice AI, autonomous agents and subagents, prompt engineering, output validation, evals</dd>
+					<dt>Languages</dt><dd>Python (PySpark, SQLAlchemy, Flask, Pandas), TypeScript and JavaScript (React, TanStack Start, Node.js, Express), Java (Spring Boot, Apache Spark), SQL (PostgreSQL, MySQL, Spark SQL)</dd>
+					<dt>Cloud and data</dt><dd>AWS (ECS, Lambda, S3, Glue, Athena, Aurora, API Gateway, CloudWatch, RDS), Supabase, Databricks, Snowflake, Delta Lake, Airflow, Docker</dd>
+					<dt>Dev tools</dt><dd>Git, GitHub, Jenkins, Spinnaker, Jules, Vite, Capacitor, Deno, Bun, REST APIs, ETL and ELT design, data modeling, automated testing, Linux</dd>
+					<dt>Payments and security</dt><dd>Stripe Connect, Stripe Identity, RevenueCat, fraud detection, vulnerability remediation</dd>
+				</dl>
+			</div>
+		</section>
+
+		<section class="marketing">
+			<h2>I find the money hiding in the data</h2>
+			<div class="text">
+				<p>As a marketing data analyst at <b>Flywheel Digital</b> and <b>Marriott International</b>, I used SQL, Excel and Python to manage enterprise accounts, run market research and find insights that significantly increased client revenue and advertising ROI.</p>
+				<p>At Flywheel Digital I contributed to a case study that boosted Prime Day revenue by <b>$1.8 million</b> year over year. I also managed high-budget accounts and used advanced data techniques to improve consumer insights and profitability.</p>
+				<a href="https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:b4417050-804d-498f-9ae5-e3ab7876a647">Previous resume (PDF)</a>
+			</div>
 		</section>
 
 		<section class="founder">
 			<img src="images/founders.jpg" width="1400" height="1500" alt="Charles and a colleague in Boost Organic sweatshirts" loading="lazy">
 			<div class="text">
 				<h2>I started an ad agency</h2>
-				<p>I founded <b>Boost Organic Inc.</b>, an advertising agency with multiple clients. It won a grant from the business incubator at the University of Maryland, Shady Grove, and ranks top in search for “Boost Organic.”</p>
+				<p>I founded <b>Boost Organic Inc.</b>, an advertising agency with multiple clients. It won a $3,000 grant from the business incubator at the University of Maryland, Shady Grove, holds a 5-star review on Google and ranks top in search for “Boost Organic.”</p>
 				<a class="btn" href="https://www.google.com/search?q=boost+organic+inc">See Boost Organic on Google</a>
 			</div>
 		</section>
@@ -60,9 +145,9 @@
 		<section class="coder">
 			<div class="text">
 				<h2>And I build the tools myself</h2>
-				<p>At <b>Headstarter AI</b> I built five AI projects, including a customer support bot and an AI Rate My Professor.</p>
+				<p>At <b>Headstarter AI</b> I built five AI projects, including a customer support bot and an AI Rate My Professor, plus a personal website.</p>
 				<p>At the <b>CodePath</b> bootcamp I worked through classic algorithms, Big O notation and the UMPIRE method, and wrote this Python bot, which scrapes Amazon prices into a live Excel document.</p>
-				<p>I’m now a computer science major and data science minor at <b>UMGC</b>, studying algorithms, systems and architecture, software engineering and database administration.</p>
+				<p>At <b>UMGC</b> I studied computer science with a data science minor: programming, systems and architecture, software engineering principles, mathematics, algorithms, data analysis and database administration.</p>
 			</div>
 <pre tabindex="0" aria-label="Python code from the Amazon price bot"><code><i># Connect to website</i>
 page = requests.get(URL, headers=headers)
@@ -80,8 +165,8 @@ seller = soup2.find(id=<u>'sellerProfileTriggerId'</u>).get_text()
 seller = seller.strip()</code></pre>
 		</section>
 
-		<section class="projects" id="projects">
-			<h2>Projects</h2>
+		<section class="projects">
+			<h2>Where I started</h2>
 			<div class="grid">
 				<div class="uber">
 					<h3>Uber driver pay</h3>

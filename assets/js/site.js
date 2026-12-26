@@ -9,6 +9,9 @@
 
 	const shapes = [
 		{ caption: caption.textContent },
+		{ text: '4 days', caption: 'How long I took to clear security fixes at JPMorgan Chase that are typically scoped at about three months.' },
+		{ text: '40%', caption: 'Cut from customer support resolution time by an AI agent I built at Headstarter AI.' },
+		{ text: '1,000+', caption: 'People who have used my personal portfolio.' },
 		{ text: '$1.8M', caption: 'Added to Prime Day revenue, year over year, in a case study I contributed to at Flywheel Digital.' },
 		{ text: '$3,000', caption: 'Grant awarded to my agency, Boost Organic, by the University of Maryland, Shady Grove, business incubator.' },
 		{ star: true, caption: 'Boost Organic holds a 5-star review on Google.' },
