@@ -1,233 +1,141 @@
-<!DOCTYPE HTML>
-<!--
-	Hyperspace by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Charles Mbakop</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-		
-	</head>
-	<body class="is-preload">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'none'">
+	<meta name="referrer" content="strict-origin-when-cross-origin">
+	<title>Charles Mbakop</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="Charles Mbakop: marketing data analyst, founder of Boost Organic and computer science student at UMGC.">
+	<meta name="theme-color" content="#ffd021">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+	<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+	<a class="skip" href="#about">Skip to content</a>
 
-		<!-- Sidebar -->
-		<section id="sidebar">
-			<div class="inner">
-				<nav>
-					<ul>
-						<li><a href="#intro">Welcome</a></li>
-						<li><a href="#one">About Me</a></li>
-						<li><a href="#two">Projects</a></li>
-						<li><a href="#three">Get in touch</a></li>
-					</ul>
-				</nav>
+	<header class="hero" id="intro">
+		<nav aria-label="Main">
+			<a href="#about">About</a>
+			<a href="#projects">Projects</a>
+			<a href="#contact">Contact</a>
+			<a href="https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:b4417050-804d-498f-9ae5-e3ab7876a647">Resume</a>
+		</nav>
+		<canvas id="stage" role="img" aria-label="Portrait of Charles Mbakop drawn with thousands of dots"></canvas>
+		<div class="copy">
+			<h1>Charles Mbakop</h1>
+			<p class="lede">Marketing data analyst, start-up founder and computer science student. Those dots are data points. Push them around.</p>
+			<div class="picks" role="group" aria-label="Rearrange the dots">
+				<button type="button" data-shape="0" aria-pressed="true">Me</button>
+				<button type="button" data-shape="1" aria-pressed="false">$1.8M</button>
+				<button type="button" data-shape="2" aria-pressed="false">$3,000</button>
+				<button type="button" data-shape="3" aria-pressed="false">5 stars</button>
+			</div>
+			<p id="caption">Hi, I’m Charles. Pick a number to see where it comes from.</p>
+		</div>
+	</header>
+
+	<main>
+		<section class="analyst" id="about">
+			<div class="text">
+				<h2>I find the money hiding in the data</h2>
+				<p>As a marketing data analyst at <b>Flywheel Digital</b> and <b>Marriott International</b>, I used SQL, Excel and Python to manage enterprise accounts, run market research and find insights that increased client revenue and advertising ROI.</p>
+				<p>At Flywheel Digital I contributed to a case study that boosted Prime Day revenue year over year, and managed high-budget accounts.</p>
+				<a class="btn" href="https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:b4417050-804d-498f-9ae5-e3ab7876a647">Read my resume</a>
+			</div>
+			<img src="images/charles.jpg" width="1000" height="1414" alt="Charles Mbakop smiling, wearing glasses and a dark zip-up" loading="lazy">
+		</section>
+
+		<section class="founder">
+			<img src="images/founders.jpg" width="1400" height="1500" alt="Charles and a colleague in Boost Organic sweatshirts" loading="lazy">
+			<div class="text">
+				<h2>I started an ad agency</h2>
+				<p>I founded <b>Boost Organic Inc.</b>, an advertising agency with multiple clients. It won a grant from the business incubator at the University of Maryland, Shady Grove, and ranks top in search for “Boost Organic.”</p>
+				<a class="btn" href="https://www.google.com/search?q=boost+organic+inc">See Boost Organic on Google</a>
 			</div>
 		</section>
 
-		<!-- Wrapper -->
-		<div id="wrapper">
+		<section class="coder">
+			<div class="text">
+				<h2>And I build the tools myself</h2>
+				<p>At <b>Headstarter AI</b> I built five AI projects, including a customer support bot and an AI Rate My Professor.</p>
+				<p>At the <b>CodePath</b> bootcamp I worked through classic algorithms, Big O notation and the UMPIRE method, and wrote this Python bot, which scrapes Amazon prices into a live Excel document.</p>
+				<p>I’m now a computer science major and data science minor at <b>UMGC</b>, studying algorithms, systems and architecture, software engineering and database administration.</p>
+			</div>
+<pre tabindex="0" aria-label="Python code from the Amazon price bot"><code><i># Connect to website</i>
+page = requests.get(URL, headers=headers)
 
-			<!-- Intro -->
-			<section id="intro" class="wrapper style1 fullscreen fade-up">
-				<div class="inner">
-					<h1>Charles Mbakop</h1>
-					<p>Welcome to my personal website, feel free to take a look around! 
-						I am a computer science major and data science minor at UMGC, where I study computer programming, systems and architecture, 
-						software engineering principles, and mathematics. My coursework also includes computer algorithms, data analysis, and database administration. 
-						<br />
-					</p>
-					<ul class="actions">
-						<li><a href="#one" class="button scrolly">Learn more</a></li>
-					</ul>
+<i># Pulling content from page</i>
+soup1 = BeautifulSoup(page.content, <u>"html.parser"</u>)
+
+<i># Making pretty</i>
+soup2 = BeautifulSoup(soup1.prettify(), <u>"html.parser"</u>)
+
+<i># Finding current seller name on the listing</i>
+seller = soup2.find(id=<u>'sellerProfileTriggerId'</u>).get_text()
+
+<i># Removing white spaces</i>
+seller = seller.strip()</code></pre>
+		</section>
+
+		<section class="projects" id="projects">
+			<h2>Projects</h2>
+			<div class="grid">
+				<div class="uber">
+					<h3>Uber driver pay</h3>
+					<p>My Python program works out a driver’s pay from hours and mileage. Try it here.</p>
+					<output id="pay" for="hours miles">$224.00</output>
+					<label for="hours">Hours driven <span id="hoursOut">8</span></label>
+					<input type="range" id="hours" min="0" max="12" step="0.5" value="8">
+					<label for="miles">Miles driven <span id="milesOut">120</span></label>
+					<input type="range" id="miles" min="0" max="300" step="5" value="120">
+					<p class="rate">$25 an hour plus $0.20 a mile</p>
 				</div>
-			</section>
-
-			<!-- One -->
-			<section id="one" class="wrapper style2 spotlights">
-				<section>
-					<a href="#" class="image"><img src="images/pic11.png" alt="Charles Mbakop" data-position="center center" /></a>
-					<div class="content">
-						<div class="inner">
-							<h2>Marketing & Data Analyst</h2>
-							<p>As a Marketing Data Analyst at <b>Flywheel Digital</b>  and <b>Marriott International</b>, I utilized tools like SQL, Excel, and 
-								Python to manage enterprise accounts, conduct market research, and generate insights that significantly increased client revenue and 
-								advertising ROI. At Flywheel Digital, I contributed to a case study that boosted Prime Day revenue by $1.8 million YoY and managed high-budget accounts, 
-								while also leveraging advanced data techniques to enhance consumer insights and profitability.</p>
-							<ul class="actions">
-								<li><a href="https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:b4417050-804d-498f-9ae5-e3ab7876a647" class="button">Resume</a></li>
-							</ul>
-						</div>
-					</div>
-				</section>
-				<section>
-					<a href="#" class="image"><img src="images/pic08.jpg" alt="Charles Mbakop" data-position="top center" /></a>
-					<div class="content">
-						<div class="inner">
-							<h2>Start-Up Founder</h2>
-							<p>As the startup founder of C-Corp Boost Organic Inc., I lead an advertising agency that was recently awarded a $3,000 Grant from the University of Maryland, Shady Grove, Business Incubator. 
-								We have acquired multiple clients and currently hold a 5-star review on Google, ranking top in SEO for the term "Boost Organic."</p>
-							<ul class="actions">
-								<li><a href="https://www.google.com/search?q=boost+organic+inc&oq=boost+organic+inc&gs_lcrp=EgZjaHJv
-									bWUyBggAEEUYOTINCAEQABiGAxiABBiKBTIKCAIQABiiBBiJBTIHCAMQABjvBdIBCDI2MjVqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8&sei=ni7aaP3bBZyviLMP3fzoqA0/" class="button">Website</a></li>
-							</ul>
-						</div>
-					</div>
-				</section>
-				<section>
-					<a href="#" class="image"><img src="images/pic099.png" alt="Charles Mbakop" data-position="25% 25%" /></a>
-					<div class="content">
-						<div class="inner">
-							<h2>Software Engineering Fellowship & Data Structures & Algo Bootcamp</h2>
-							<p>At <b>Headstarter AI</b>, I built 5 challenging AI projects, including an AI Customer Support bot and an AI Rate My Professor site using cutting-edge technologies, 
-								and developed a personal website. Additionally, in the <b>CodePath</b>, Bootcamp, I mastered classic algorithms, 
-								Big O notation, and the UMPIRE method while creating a Python bot to web scrape Amazon pricing data into a live Excel document.</p>
-						</div>
-					</div>
-				</section>
-			</section>
-
-			<!-- Two -->
-			<section id="two" class="wrapper style3 fade-up">
-				<div class="inner">
-					<h2>My Projects</h2>
-					<p>Welcome to the <b>"My Projects"</b> section, where I showcase a diverse range of programming and data science projects that demonstrate my skills and expertise. These projects highlight my ability to leverage advanced technologies 
-						and analytical tools to create innovative solutions and drive impactful results..</p>
-					<div class="features">
-						<section>
-							<span class="icon solid major fa-code"></span>
-							<h3>2021 Albuquerque Craigslist Used Car Data Analysis</h3>
-							<p>An analysis of Albuquerque, New Mexico Craigslist car listings from 2021, 
-								looking at the most prevalent features among popular cars including condition, fuel type and drive type, 
-								consumer brand favoritism, and model year preferences. 
-							</p>
-						</section>
-						<section>
-							<span class="icon solid major fa-lock"></span>
-							<h3>Total Quarterly Analysis</h3>
-							<p>This project analyzed 2019 sales data of various bike types across different locations to identify trends and provide actionable recommendations. 
-								The findings revealed that Racing Bikes sold the least units, particularly in Q4, 
-								while the Beach location generated the highest total revenue, especially during the same period.</p>
-						</section>
-						<section>
-							<span class="icon solid major fa-cog"></span>
-							<h3>Music Play Project - Python</h3>
-							<p>This program is a simple music player that lets users add and 
-								play songs, adjust volume, and check the date/time.</p>
-						</section>
-						<section>
-							<span class="icon solid major fa-desktop"></span>
-							<h3>Purchasing Bus Tickets - Python</h3>
-							<p>This project is about managing bus ticket sales by collecting passenger information, including their chosen stop and age, to calculate total 
-								ticket prices and analyze the demographic distribution of passengers.</p>
-						</section>
-						<section>
-							<span class="icon solid major fa-link"></span>
-							<h3>Uber Driver Pay - Python</h3>
-							<p>This program calculates the total pay for an Uber driver. Hourly rate is $25/hr, and the mileage commission os $.20.</p>
-						</section>
-					</div>
-					<ul class="actions">
-						<li><a href="https://github.com/rogelly1" class="button">GitHub</a></li>
-					</ul>
-				</div>
-			</section>
-
-			<!-- Three -->
-			<section id="three" class="wrapper style1 fade-up">
-				<div class="inner">
-					<h2>Get in touch</h2>
-					<p>Feel free to reach out for collaborations, inquiries, or any questions you may have!</p>
-					<div class="split style1">
-						<section>
-							<form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
-								<input type="hidden" name="access_key" value="41161567-b3e0-4a2d-bdef-b761df036523">
-
-								<div class="fields">
-									<div class="field half">
-										<label for="name">Name</label>
-										<input type="text" name="name" id="name" placeholder="Your Name" required>
-									</div>
-									<div class="field half">
-										<label for="email">Email</label>
-										<input type="email" name="email" id="email" placeholder="your@email.com" required>
-									</div>
-									<div class="field">
-										<label for="message">Message</label>
-										<textarea name="message" id="message" placeholder="Write your message here..." rows="5" required></textarea>
-									</div>
-								</div>
-
-								<ul class="actions">
-									<li><button type="submit" class="button primary">Send Message</button></li>
-								</ul>
-							</form>
-
-						</section>
-						<section>
-							<ul class="contact">
-								<li>
-									<h3>Address</h3>
-									<span>Silver Spring, MD, 20906 USA</span>
-								</li>
-								<li>
-									<h3>Email</h3>
-									<a href="#">cmbakop301@gmail.com</a>
-								</li>
-								<li>
-									<h3>Phone</h3>
-									<span>(301) 793-3634</span>
-								</li>
-								<li>
-									<h3>Social</h3>
-									<ul class="icons">
-										<li><a href="https://github.com/rogelly1" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-										<li><a href="https://www.instagram.com/boost.organic/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-										<li><a href="https://www.linkedin.com/in/charles-m-b885b2186/" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
-									</ul>
-								</li>
-							</ul>
-						</section>
-					</div>
-				</div>
-			</section>
-		</div>
-
-		<!-- Footer -->
-		<footer id="footer" class="wrapper style1-alt">
-			<div class="inner">
-				<ul class="menu">
-					<li>&copy; Charles Mbakop. All rights reserved.</li>
+				<ul>
+					<li><h3>Albuquerque used cars</h3><p>An analysis of 2021 Craigslist listings: the most common condition, fuel and drive types among popular cars, plus favorite brands and model years.</p></li>
+					<li><h3>Bike sales by quarter</h3><p>2019 sales across locations. Racing bikes sold the fewest units, particularly in Q4, while the Beach location earned the most revenue.</p></li>
+					<li><h3>Bus ticket sales</h3><p>A Python program that takes each passenger’s stop and age, totals the fares and breaks down who is riding.</p></li>
+					<li><h3>Music player</h3><p>A simple Python player: add songs, play them, adjust the volume, and check the date and time.</p></li>
 				</ul>
 			</div>
-		</footer>
+			<a class="btn" href="https://github.com/rogelly1">See more on GitHub</a>
+		</section>
 
-		<!-- Scripts -->
-		<script src="assets/js/jquery.min.js"></script>
-		<script src="assets/js/jquery.scrollex.min.js"></script>
-		<script src="assets/js/jquery.scrolly.min.js"></script>
-		<script src="assets/js/browser.min.js"></script>
-		<script src="assets/js/breakpoints.min.js"></script>
-		<script src="assets/js/util.js"></script>
-		<script src="assets/js/main.js"></script>
+		<section class="contact" id="contact">
+			<div class="text">
+				<h2>Got a project? Let’s talk.</h2>
+				<p>Reach out about collaborations, inquiries or any questions.</p>
+				<ul>
+					<li><a href="mailto:cmbakop301@gmail.com">cmbakop301@gmail.com</a></li>
+					<li><a href="tel:+13017933634">(301) 793-3634</a></li>
+					<li>Silver Spring, MD 20906</li>
+				</ul>
+			</div>
+			<form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+				<input type="hidden" name="access_key" value="41161567-b3e0-4a2d-bdef-b761df036523">
+				<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
+				<label for="name">Name</label>
+				<input type="text" name="name" id="name" autocomplete="name" maxlength="100" required>
+				<label for="email">Email</label>
+				<input type="email" name="email" id="email" autocomplete="email" maxlength="254" required>
+				<label for="message">Message</label>
+				<textarea name="message" id="message" rows="5" maxlength="5000" required></textarea>
+				<button type="submit" class="btn">Send message</button>
+				<p id="form-status" role="status"></p>
+			</form>
+		</section>
+	</main>
 
-		<!-- Validation Script -->
-		<script>
-			document.getElementById("contact-form").addEventListener("submit", function(e) {
-			console.log("Validation script running...");
-			const name = document.getElementById("name").value.trim();
-			const email = document.getElementById("email").value.trim();
-			const message = document.getElementById("message").value.trim();
+	<footer>
+		<span>© Charles Mbakop</span>
+		<a href="https://github.com/rogelly1">GitHub</a>
+		<a href="https://www.linkedin.com/in/charles-m-b885b2186/">LinkedIn</a>
+		<a href="https://www.instagram.com/boost.organic/">Instagram</a>
+	</footer>
 
-			if (!name || !email || !message) {
-				alert("Please fill out all fields before submitting.");
-				e.preventDefault();
-			}
-			});
-		</script>
-	</body>
+	<script src="assets/js/portrait.js"></script>
+	<script src="assets/js/site.js"></script>
+</body>
 </html>
